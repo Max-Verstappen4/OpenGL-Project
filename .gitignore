@@ -1,0 +1,17 @@
+# Dossiers à ignorer
+.vs/
+.vscode/
+build/
+
+# Fichiers compilés
+*.exe
+*.obj
+*.o
+*.dll
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
